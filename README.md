@@ -1,133 +1,39 @@
-<p align="center"><a href="https://github.com/AtharvaChavan/#"> <img align="center" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/me.png" height="200" width="200"/> </a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.svg"><img src="assets/hero.svg" width="100%" alt="Hallo Welt! Ich heiße Atharva. AC, Atharva Chavan, Head of Sales Engineering, ANZ."></picture></p>
 
-# Hallo Welt!👋 Ich heiße <a href="https://atharvachavan.github.io/brainmetron/">Atharva</a>🙋‍♂️
-
-## About me: <br>
-◾ :student: **IT Engg** with Hons. degree in **Data Science**.<br/>
-◾ 💻 Currently Working as **[Technical Sales Engineering @ LightMetrics][LightMetrics]**.
-<br/>
-◾ :chess_pawn: Love to play **[Chess][Chess]**.
-<br/>
-◾ ❤ Fun fact: I love to  watch **[Movies](https://www.netflix.com/in/title/81039381)** as  well
-<br/> <br/> <br/>   
-
----
-
-### Working on a startup: <a href="https://atharvachavan.github.io/brainmetron/"> **BrainMetron** </a>:mechanical_arm:	
-
-<b>:brain: Stay Sharp!</b><br>
-  <p align="center"><a href="https://atharvachavan.github.io/brainmetron/"> <img src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/Magnus.gif" alt="Magnus" />  </a>
-
-
----
-
-<details>
-  <summary> 
-    <a target="_blank">
-    <img src="https://raw.githubusercontent.com/AtharvaChavan/Hosting/main/imgs/Handshake.gif"  height="25px" style="max-width:100%;">
-  </a> 
-    <b> Connect with me: 🧧</b></font></summary> 
-    
-</br> 
-
-[<img align="left" alt="Atharva | Github" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/linkedin.svg" />][Linkedin]
-[<img align="left" alt="Atharva | Github" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/github.svg" />][myprofile]
-[<img align="left" alt="Atharva | Instagram" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/instagram.svg" />][instagram]
-[<img align="left" alt="Atharva | Twitter" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/twitter.svg" />][twitter]
-[<img align="left" alt="Atharva | Facebook" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/facebook.svg" />][facebook]
-[<img align="left" alt="Atharva | Facebook" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/telegram.svg" />][Telegram]
-[<img align="left" alt="Atharva | Facebook" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/Chess%20Q.svg" />][Chess]
-[<img align="left" alt="Atharva | Github" width="35px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/gmail.svg" />][Gmail]
-
-</details>
-<br/>
-
-[<img align="right" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/comp.gif" alt="Coder GIF" height="280">][myprofile]
-
-### <br> <br> Wanna Buy me a Coffee? <br> 
-
-[<img align="left" alt="Atharva's Coffee" width="250px" src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/BMC.svg" style="vertical-align:middle; margin: 4% 10%"/>][buymeacoffee]
-<br/><br/> <br/><br/> <br> <br/><br/> <br/> 
-
----
 <p align="center">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
+  <a href="https://atharvachavan.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-website-still.svg"><img src="assets/btn-website.svg" height="46" alt="Website"></picture></a>
+  <a href="https://www.linkedin.com/in/atharvachavan/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-linkedin-still.svg"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></picture></a>
+  <a href="mailto:Atharvachavan1@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-email-still.svg"><img src="assets/btn-email.svg" height="46" alt="Email"></picture></a>
+  <a href="https://t.me/BrainMetron"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-telegram-still.svg"><img src="assets/btn-telegram.svg" height="46" alt="Telegram"></picture></a>
 </p>
 
-<h3 align="center">Tactics is knowing what to do when there is something to do; Strategy is knowing what to do when there is Nothing to do.</h3>
-<br>
-<!-- For making transition 
-<p align="center">
-<img src="https://media.giphy.com/media/l46CuOJgbOJVjhuw0/giphy.gif" width="270px">
-<img src="https://media.giphy.com/media/xTiTnnEWYFqDYVs2RO/giphy.gif" width="120px">
-<img src="https://media.giphy.com/media/l46CuOJgbOJVjhuw0/giphy.gif" width="400px"></p>
--->
+## 👨‍💻 About me
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg"><img src="assets/terminal.svg" width="780" alt="Atharva Chavan, AC. Head of Sales Engineering, ANZ at LightMetrics. Fleet safety AI, from first demo to onboarded customer. Previously enterprise contract software at Icertis, US. IT engineer with Honours in Data Science. Off-hours: chess, movies, BrainMetron."></picture></p>
+
+## 📡 Results
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/results-still.svg"><img src="assets/results.svg" width="100%" alt="7 of 7 pilots onboarded, LightMetrics, since March 2026. 41% shorter contract cycles, Icertis. 86%+ RFP and POC win rate, Icertis, 2024 to 2026."></picture></p>
+
+<p align="center"><a href="https://atharvachavan.github.io/#impact"><b>See how each one happened</b></a></p>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><img src="assets/divider.svg" width="100%" alt=""></picture></p>
+
+## ♟️ My startup: <a href="https://www.brainmetron.com/">BrainMetron</a>
+
+🧠 **Stay sharp!** Online chess coaching, from beginner to advanced.
+
+<p align="center"><a href="https://www.brainmetron.com/"><img src="https://github.com/AtharvaChavan/Hosting/blob/main/imgs/Magnus.gif" width="648" alt="Magnus Carlsen and Sergey Karjakin at the chessboard"></a></p>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quote-still.svg"><img src="assets/quote.svg" width="100%" alt="Tactics is knowing what to do when there is something to do. Strategy is knowing what to do when there is nothing to do."></picture></p>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><img src="assets/divider.svg" width="100%" alt=""></picture></p>
+
+<h3 align="center"><img src="https://raw.githubusercontent.com/AtharvaChavan/Hosting/main/imgs/Handshake.gif" height="26" alt=""> Connect with me</h3>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
-  <img src="https://media.giphy.com/media/26BREDkItN0Yy3i6Y/giphy.gif" width="30px" height="30px">
+  <a href="https://www.instagram.com/atharva___chavan">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://twitter.com/Atharvachavan4u">X</a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/AtharvaChavan4u">Facebook</a> &nbsp;·&nbsp;
+  <a href="https://www.buymeacoffee.com/AtharvaChavan">☕ Buy me a coffee</a>
 </p>
-
-
----
-[buymeacoffee]: https://www.buymeacoffee.com/AtharvaChavan
-[myprofile]: <https://github.com/AtharvaChavan>
-[Telegram]: <https://t.me/BrainMetron>
-[Linkedin]: <https://www.linkedin.com/in/atharvachavan>
-[Gmail]: <mailto:AtharvaChavan1@gmail.com>
-[facebook]: <https://www.facebook.com/AtharvaChavan4u>
-[instagram]: <https://www.instagram.com/atharva___chavan>
-[twitter]: <https://twitter.com/Atharvachavan4u>
-[Chess]:  <https://atharvachavan.github.io/brainmetron/>
-[DS]: https://www.computerscience.org/careers/data-science/
-[Chegg]: https://www.chegg.com/
-[EPAM]: https://www.epam.com/
-[Zensar]: https://www.zensar.com/
-[LightMetrics]: https://www.linkedin.com/in/atharvachavan/
