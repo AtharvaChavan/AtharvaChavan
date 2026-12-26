@@ -5,7 +5,7 @@
 ## About me: <br>
 ◾ :student: **IT Engg** with Hons. degree in **Data Science**.<br/>
 ◾ 💻 Currently Working as **[Technical Sales Engineering @ LightMetrics][LightMetrics]**.
-<br/
+<br/>
 ◾ :chess_pawn: Love to play **[Chess][Chess]**.
 <br/>
 ◾ ❤ Fun fact: I love to  watch **[Movies](https://www.netflix.com/in/title/81039381)** as  well
