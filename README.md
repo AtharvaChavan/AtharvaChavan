@@ -32,7 +32,7 @@
 <h3 align="center"><img src="https://raw.githubusercontent.com/AtharvaChavan/Hosting/main/imgs/Handshake.gif" height="26" alt=""> Connect with me</h3>
 
 <p align="center">
-  <a href="https://www.instagram.com/atharva___chavan">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/atharva.chavan.official">Instagram</a> &nbsp;·&nbsp;
   <a href="https://twitter.com/Atharvachavan4u">X</a> &nbsp;·&nbsp;
   <a href="https://www.facebook.com/AtharvaChavan4u">Facebook</a> &nbsp;·&nbsp;
   <a href="https://www.buymeacoffee.com/AtharvaChavan">☕ Buy me a coffee</a>
